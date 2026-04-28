@@ -1,0 +1,13 @@
+begin {
+    // Type mismatch: 'x' is declared as int but assigned a bool literal.
+    //
+    // Compiler  → catches this BEFORE running anything (static analysis).
+    //             Nothing is printed, error is reported immediately.
+    //
+    // Interpreter → walks the AST line by line at runtime.
+    //               It prints 99 first, then crashes on the bad line.
+
+    print(99);     // this runs fine
+    int x = true;   // <-- type mismatch caught here, at runtime by interpreter
+    print(x);       // never reached
+} end

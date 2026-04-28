@@ -1,0 +1,7 @@
+begin {
+    // Missing semicolon after declaration — a syntax (parse) error.
+    // Both the interpreter and the compiler share the same parser,
+    // so BOTH will report the exact same error before doing anything else.
+    int x = 10
+    print(x);
+} end

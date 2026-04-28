@@ -1,0 +1,11 @@
+begin {
+    int x = 10;      // missing semicolon
+    int y = 20;      // missing semicolon
+    print(x + y);
+    int z = 99;   // type mismatch: bool declared but int literal assigned
+    print(z);
+
+    for (int i = 0; i < 5; i = i+1){
+        print(i);
+    }
+} end
